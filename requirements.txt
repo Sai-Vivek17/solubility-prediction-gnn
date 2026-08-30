@@ -1,0 +1,13 @@
+numpy
+pandas
+torch
+torch-geometric
+deepchem
+rdkit
+scikit-learn
+lightgbm
+matplotlib
+seaborn
+tqdm
+jupyterlab
+wandb
